@@ -1,4 +1,11 @@
-import ReactPaginate from "react-paginate";
+import ReactPaginateModule from "react-paginate";
+
+const ReactPaginate =
+  (
+    ReactPaginateModule as unknown as {
+      default?: typeof ReactPaginateModule;
+    }
+  ).default ?? ReactPaginateModule;
 import css from "./Pagination.module.css";
 
 interface PaginationProps {

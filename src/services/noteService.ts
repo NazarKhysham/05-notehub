@@ -20,7 +20,7 @@ const api = axios.create({
 });
 
 export const fetchNotes = async (
-  params: FetchNotesParams
+  params: FetchNotesParams,
 ): Promise<FetchNotesResponse> => {
   const response = await api.get<FetchNotesResponse>("/notes", {
     params,

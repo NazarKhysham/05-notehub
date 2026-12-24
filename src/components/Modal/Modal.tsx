@@ -38,6 +38,6 @@ export default function Modal({ children, onClose }: ModalProps) {
     >
       <div className={css.modal}>{children}</div>
     </div>,
-    document.body
+    document.body,
   );
 }
